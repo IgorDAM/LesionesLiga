@@ -65,3 +65,9 @@ Cada sábado se contrastan las lesiones activas con las fuentes, se anotan las a
 - Notas sobre altas: Christensen vuelve a tener molestias en el sóleo desde el 19-11 (episodio nuevo sin diagnóstico, no registrado); Aubameyang tiene molestias de tobillo desde el 19-11 (otro diagnóstico, no recaída del menisco); Juan Cruz no usa el alta del 07-10 porque es anterior a la recaída.
 - Altas cerradas con fecha: ninguna. Siguen sin confirmar por Igor las altas probables de las revisiones del 18-10 (Militão, Jesé), 24-10 y 31-10.
 - Sin cambios en filas abiertas existentes.
+
+## 22-11-2026 · complemento con los eventos del 15 al 21-11
+- Método: se leyó la página de eventos de FútbolFantasy (solo conserva del 15 al 21-11, así que no sirve para reconstruir del 1 al 14-11) y se abrieron las noticias de los jugadores que figuraban como baja y no estaban en la base.
+- Cargadas (3 filas, todas `revisar=true`): Peque (Sevilla, isquiotibiales, 03-11), Manu Sánchez (Levante, isquiotibial derecho leve, parte del 01-11) y Fernando Calero (Málaga, sobrecarga de isquiotibiales, 21-11). Altas probables en `seed/altas.csv`: Peque y Manu Sánchez (disponibles el 17-11 según FútbolFantasy, evidencia débil).
+- No cargadas: Gerard Moreno (Villarreal, problema muscular el 30-10, sin zona ni tipo), Foyth (Villarreal, sin diagnóstico), Hugo Novoa (Alavés, pinchazo en los isquiotibiales el 21-11, pendiente de pruebas), Morante (Betis, golpe en la cadera el 11-11: el catálogo no tiene zona de cadera) y Ceballos (molestias musculares, sin diagnóstico). Riquelme tenía faringitis (no es una lesión).
+- No revisados por falta de tiempo: Yeboah, Ejuke, Santiago, Boayar, Edu Expósito, Urko, Akhomach, Vertrouwd y el resto de «tocados» de la lista de eventos.
